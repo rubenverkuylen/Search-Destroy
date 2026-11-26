@@ -14,18 +14,15 @@ let seeking = false;
 async function loadTracks() {
   // Reads the folder's directory listing (works on a local server,
   // e.g. `python3 -m http.server`, which lists the folder's files).
-  const res = await fetch(AUDIO_DIR);
-  if (!res.ok) throw new Error(`Could not read "${AUDIO_DIR}" (${res.status})`);
+  const res = await fetch(AUDIO_DIR + "files.json");
+  if (!res.ok)
+    throw new Error(`Could not read "${AUDIO_DIR}files.json" (${res.status})`);
 
-  const html = await res.text();
-  const doc = new DOMParser().parseFromString(html, "text/html");
+  const files = await res.json();
 
-  const files = [...doc.querySelectorAll("a")]
-    .map((a) => a.getAttribute("href") || "")
-    .map((href) => decodeURIComponent(href.split("?")[0].split("/").pop()))
-    .filter((name) => EXTENSIONS.test(name));
-
-  const unique = [...new Set(files)].sort((a, b) =>
+  const unique = [
+    ...new Set(files.filter((name) => EXTENSIONS.test(name))),
+  ].sort((a, b) =>
     a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }),
   );
 
