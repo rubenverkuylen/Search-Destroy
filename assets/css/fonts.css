@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "Univers Next Variable";
+  src: url("/assets/fonts/Univers\ Next\ Variable.ttf") format("truetype");
+  font-weight: 300 900;
+  font-width: 75 140;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GB Jones";
+  src: url("/assets/fonts/GBJones-Lite.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Search &amp; Destroy</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <main class="split">
+      <section class="info">
+        <h1>Search &amp; Destroy</h1>
+        <p>
+          We have more tools than ever to record, produce and share sound and
+          music. Phones capture every conversation, plugins generate music to
+          match a “mood,” and every radio show ends up stored on a server. But
+          does this abundance make us more engaged with sound, or just more
+          surrounded by it? What can we learn, as developing artists, from
+          “leaving out”?
+        </p>
+        <p>
+          This second-year course within
+          <a
+            href="https://www.kabk.nl/en/academy-wide-education/common-domain/programme-description"
+            target="_blank"
+            >Common Domain</a
+          >
+          looks at
+          <strong
+            >capturing, processing and distributing sound and music.</strong
+          >
+          Instead of a traditional approach, though, we experiment with
+          filtering, omitting, deleting and destroying as part of the artistic
+          process. In every discipline, knowing what to leave out is as
+          important as what you add.
+        </p>
+        <p>
+          Each student makes their own field recordings and finds footage, then
+          learns to edit, generate and sonically “collage” this material using
+          various software and plugins. The course is based on learning by
+          doing: you’ll work with microphones, recorders, software and speakers
+          throughout. Along the way you develop practical and conceptual skills,
+          learn to organise sound and process, and grow more confident with
+          sound, including the confidence to leave things out.
+        </p>
+        <p>
+          <strong>As a final outcome, students make a “release,”</strong>
+          deciding on their own terms what it includes, how it’s stored, and how
+          it’s shared. The course ends with a presentation of the release and
+          the process behind it.
+        </p>
+      </section>
+
+      <section class="right" id="right">
+        <div class="intro">
+          A selection of experiments students made during the classes
+        </div>
+        <ul class="tracks" id="tracks" aria-label="Tracks"></ul>
+        <div class="player">
+          <input
+            type="range"
+            id="seek"
+            min="0"
+            max="100"
+            step="0.1"
+            value="0"
+            aria-label="Seek"
+          />
+          <span class="time" id="time">0:00 / 0:00</span>
+          <audio id="audio" preload="auto"></audio>
+        </div>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
